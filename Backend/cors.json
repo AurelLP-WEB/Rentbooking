@@ -1,0 +1,8 @@
+[
+  {
+    "origin": ["http://localhost:3000", "https://bokarent.se", "https://www.bokarent.se"],
+    "method": ["GET", "POST", "PUT", "DELETE", "HEAD"],
+    "responseHeader": ["Content-Type", "Authorization"],
+    "maxAgeSeconds": 3600
+  }
+]

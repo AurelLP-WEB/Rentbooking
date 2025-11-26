@@ -1,0 +1,30 @@
+{
+  "name": "bokarent",
+  "version": "1.0.0",
+  "main": "server.mjs",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server/server.mjs",
+    "start-emulators": "node scripts/start-emulators.cjs",
+    "test-e2e": "node scripts/test-e2e.js",
+    "test-admin": "node scripts/test-admin.js",
+    "migrate-services": "node scripts/migrate-services.js",
+    "remove-duplicates": "node scripts/remove-duplicate-categories.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-list-endpoints": "^7.1.1",
+    "express-rate-limit": "^8.0.1",
+    "firebase-admin": "^13.4.0",
+    "nodemailer": "^7.0.5",
+    "stripe": "^18.4.0"
+  }
+}

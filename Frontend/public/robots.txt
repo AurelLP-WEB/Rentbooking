@@ -1,0 +1,14 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Disallow: /admin/
+Disallow: /kund/
+Disallow: /foretag/
+Disallow: /api/
+Disallow: /auth/
+Allow: /katalog/
+Allow: /kontakt/
+Allow: /om-oss/
+Allow: /tjanster/
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
